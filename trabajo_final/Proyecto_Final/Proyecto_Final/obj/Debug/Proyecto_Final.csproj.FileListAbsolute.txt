@@ -1,0 +1,12 @@
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.exe.config
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.exe
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.pdb
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csproj.AssemblyReference.cache
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.FrmPrincipal.resources
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.FrmRegistrarGastos.resources
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.FrmRegistrarIngresos.resources
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.Properties.Resources.resources
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csproj.GenerateResource.cache
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csproj.CoreCompileInputs.cache
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.exe
+C:\Users\laras\Downloads\Smart_Finance_5_Formularios\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.pdb
